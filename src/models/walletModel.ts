@@ -120,7 +120,7 @@ class UserWallet {
         .where({ wallet_id })
         .first();
 
-      return updatedWallet.balance
+      return updatedWallet
         ? {
             balance: updatedWallet.balance,
           }
